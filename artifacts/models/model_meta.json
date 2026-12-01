@@ -1,0 +1,171 @@
+{
+  "model_version": 1,
+  "trained_at": "2026-11-20T08:22:18+00:00",
+  "features": [
+    "speed_kmph",
+    "accel_x",
+    "accel_y",
+    "brake_pressure",
+    "steering_angle",
+    "throttle",
+    "lane_deviation",
+    "phone_usage",
+    "headway_distance",
+    "reaction_time"
+  ],
+  "classes": [
+    "Aggressive",
+    "Distracted",
+    "Safe"
+  ],
+  "params": {
+    "objective": "multiclass",
+    "num_class": 3,
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbosity": -1,
+    "force_col_wise": true,
+    "n_estimators": 600,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "max_depth": -1,
+    "min_child_samples": 20,
+    "subsample": 0.9,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.9,
+    "reg_alpha": 0.0,
+    "reg_lambda": 0.0,
+    "min_split_gain": 0.0
+  },
+  "history": {
+    "best_iteration": 245,
+    "n_estimators_configured": 600,
+    "early_stopping_rounds": 60,
+    "train_rows": 21000,
+    "validation_rows": 4500,
+    "classes": [
+      "Aggressive",
+      "Distracted",
+      "Safe"
+    ],
+    "expected_labels": [
+      "Safe",
+      "Aggressive",
+      "Distracted"
+    ]
+  },
+  "data_summary": {
+    "n_rows": 30000,
+    "split_sizes": {
+      "train": 21000,
+      "validation": 4500,
+      "test": 4500
+    },
+    "split_seed": 42,
+    "train_class_counts": {
+      "Distracted": 7000,
+      "Aggressive": 7000,
+      "Safe": 7000
+    },
+    "validation_class_counts": {
+      "Distracted": 1500,
+      "Safe": 1500,
+      "Aggressive": 1500
+    },
+    "test_class_counts": {
+      "Aggressive": 1500,
+      "Distracted": 1500,
+      "Safe": 1500
+    },
+    "dataset_path": "E:\\driver_behavior_monitoring_system\\data\\Driver_Behavior.csv"
+  },
+  "test_metrics": {
+    "n_samples": 4500,
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "per_class": {
+      "Safe": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1500
+      },
+      "Aggressive": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1500
+      },
+      "Distracted": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1500
+      }
+    },
+    "per_class_recall": {
+      "Safe": 1.0,
+      "Aggressive": 1.0,
+      "Distracted": 1.0
+    },
+    "confusion_matrix": [
+      [
+        1500,
+        0,
+        0
+      ],
+      [
+        0,
+        1500,
+        0
+      ],
+      [
+        0,
+        0,
+        1500
+      ]
+    ],
+    "labels": [
+      "Safe",
+      "Aggressive",
+      "Distracted"
+    ],
+    "classification_report": {
+      "Safe": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1500.0
+      },
+      "Aggressive": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1500.0
+      },
+      "Distracted": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1500.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4500.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4500.0
+      }
+    }
+  },
+  "seed": 42,
+  "note": "LightGBM 原生处理缺失值；预处理器未在测试集上拟合。"
+}

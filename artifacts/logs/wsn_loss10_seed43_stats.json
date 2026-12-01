@@ -1,0 +1,60 @@
+{
+  "n_samples": 1000,
+  "n_nodes": 4,
+  "packets_sent": 4000,
+  "packets_received": 3603,
+  "packets_lost": 397,
+  "pdr": 0.90075,
+  "actual_loss_rate": 0.09925,
+  "configured_loss_rate": 0.1,
+  "avg_delay_ms": 30.001594504579515,
+  "min_delay_ms": 10.005,
+  "max_delay_ms": 49.981,
+  "configured_delay_range_ms": [
+    10.0,
+    50.0
+  ],
+  "complete_samples": 656,
+  "complete_sample_rate": 0.656,
+  "mean_feature_completeness": 0.9015,
+  "avg_missing_features": 0.985,
+  "seed": 43,
+  "per_node": {
+    "N1": {
+      "node_id": "N1",
+      "name": "车辆运动节点",
+      "sent": 1000,
+      "received": 900,
+      "lost": 100,
+      "pdr": 0.9,
+      "node_complete_rate": 0.9
+    },
+    "N2": {
+      "node_id": "N2",
+      "name": "驾驶操作节点",
+      "sent": 1000,
+      "received": 909,
+      "lost": 91,
+      "pdr": 0.909,
+      "node_complete_rate": 0.909
+    },
+    "N3": {
+      "node_id": "N3",
+      "name": "道路关系节点",
+      "sent": 1000,
+      "received": 888,
+      "lost": 112,
+      "pdr": 0.888,
+      "node_complete_rate": 0.888
+    },
+    "N4": {
+      "node_id": "N4",
+      "name": "驾驶状态节点",
+      "sent": 1000,
+      "received": 906,
+      "lost": 94,
+      "pdr": 0.906,
+      "node_complete_rate": 0.906
+    }
+  }
+}

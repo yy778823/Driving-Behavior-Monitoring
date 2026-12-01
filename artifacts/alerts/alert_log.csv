@@ -1,0 +1,2 @@
+sample_id,true_label,predicted_label,p_Safe,p_Aggressive,p_Distracted,risk_score,model_level,rule_level,alert_level,alert_label,reasons,triggered_rules,missing_features,missing_count,feature_completeness,data_complete,source,loss_rate,seed,evaluated_at,logged_at
+100423,,Safe,0.9999975596471123,2.365677337771468e-06,7.46755498673766e-08,2.440352887638845e-06,0,2,2,二级预警,[超速] 车速 140.0 km/h，超过仿真阈值 100 km/h；阈值规则将告警等级提升至 二级预警（规则最高等级 2）,overspeed,,0,1.0,True,console,0.0,465,2026-11-13T08:58:05+00:00,2026-11-13T08:58:05+00:00

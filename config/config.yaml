@@ -1,0 +1,135 @@
+project:
+  name: "基于模拟车辆遥测数据的无线传感网络驾驶行为监测与分级告警系统"
+  short_name: "驾驶行为监测与分级告警系统"
+  version: "1.0.0"
+  seed: 42
+
+data:
+  csv_path: "data/Driver_Behavior.csv"
+  target: "behavior_label"
+  labels: ["Safe", "Aggressive", "Distracted"]
+  features:
+    - speed_kmph
+    - accel_x
+    - accel_y
+    - brake_pressure
+    - steering_angle
+    - throttle
+    - lane_deviation
+    - phone_usage
+    - headway_distance
+    - reaction_time
+  feature_groups:
+    motion:
+      name: "车辆运动节点"
+      node_id: "N1"
+      features: ["speed_kmph", "accel_x", "accel_y"]
+    operation:
+      name: "驾驶操作节点"
+      node_id: "N2"
+      features: ["brake_pressure", "throttle", "steering_angle"]
+    road:
+      name: "道路关系节点"
+      node_id: "N3"
+      features: ["lane_deviation", "headway_distance"]
+    state:
+      name: "驾驶状态节点"
+      node_id: "N4"
+      features: ["phone_usage", "reaction_time"]
+
+split:
+  test_size: 0.15
+  val_size: 0.15
+  stratify: true
+
+model:
+  n_estimators: 600
+  learning_rate: 0.05
+  num_leaves: 31
+  max_depth: -1
+  min_child_samples: 20
+  subsample: 0.9
+  subsample_freq: 1
+  colsample_bytree: 0.9
+  reg_alpha: 0.0
+  reg_lambda: 0.0
+  min_split_gain: 0.0
+  early_stopping_rounds: 60
+  n_jobs: -1
+  verbosity: -1
+
+wsn:
+  # 逻辑仿真：单跳星型拓扑，4 个虚拟节点 -> 1 个网关
+  loss_rates: [0.0, 0.05, 0.10, 0.20]
+  delay_min_ms: 10
+  delay_max_ms: 50
+  seeds: [42, 43, 44]
+  default_loss_rate: 0.10
+  default_seed: 42
+
+alerts:
+  # 阈值由验证集校准后写入 artifacts/models/alert_thresholds.json；
+  # 这里的数值只在尚未校准时作为显式后备值。
+  fallback_thresholds:
+    level1: 0.40
+    level2: 0.60
+    level3: 0.80
+  # 校准目标：在验证集“风险/非风险”二分类上达到的精确率
+  target_precision:
+    level1: 0.85
+    level2: 0.95
+    level3: 0.99
+  # 以下阈值为本项目仿真配置，不是正式道路安全标准。
+  rules:
+    - id: overspeed
+      field: speed_kmph
+      operator: ">"
+      value: 100.0
+      severity: 2
+      label: "超速"
+      message: "车速 {value:.1f} km/h，超过仿真阈值 {threshold:.0f} km/h"
+    - id: harsh_braking
+      field: brake_pressure
+      operator: ">"
+      value: 75.0
+      severity: 2
+      label: "急刹车"
+      message: "制动压力 {value:.1f}，超过仿真阈值 {threshold:.0f}"
+    - id: close_headway
+      field: headway_distance
+      operator: "<"
+      value: 10.0
+      severity: 2
+      label: "跟车过近"
+      message: "跟车距离 {value:.1f} m，低于仿真阈值 {threshold:.0f} m"
+    - id: lane_drift
+      field: lane_deviation
+      operator: ">"
+      value: 1.5
+      severity: 2
+      label: "车道偏移过大"
+      message: "车道偏移 {value:.2f} m，超过仿真阈值 {threshold:.1f} m"
+    - id: phone_use
+      field: phone_usage
+      operator: "=="
+      value: 1.0
+      severity: 3
+      label: "使用手机"
+      message: "检测到手机使用标志 = {value:.0f}"
+    - id: slow_reaction
+      field: reaction_time
+      operator: ">"
+      value: 1.5
+      severity: 1
+      label: "反应迟缓"
+      message: "反应时间 {value:.2f} s，超过仿真阈值 {threshold:.1f} s"
+
+paths:
+  artifacts: "artifacts"
+  model_dir: "artifacts/models"
+  metrics_dir: "artifacts/metrics"
+  figures_dir: "artifacts/figures"
+  logs_dir: "artifacts/logs"
+  experiments_dir: "artifacts/experiments"
+  reports_dir: "artifacts/reports"
+  alerts_dir: "artifacts/alerts"

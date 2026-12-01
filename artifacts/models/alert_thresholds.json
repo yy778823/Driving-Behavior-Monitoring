@@ -1,0 +1,56 @@
+{
+  "level1": 0.4,
+  "level2": 0.6,
+  "level3": 0.8,
+  "calibrated_at": "2026-11-20T08:22:19+00:00",
+  "calibration_split": "validation",
+  "n_validation_samples": 4500,
+  "n_risky_validation_samples": 3000,
+  "risk_definition": "R = P(Aggressive) + P(Distracted)",
+  "disclaimer": "风险评分表示模型对风险行为类别的预测倾向，不代表事故概率。",
+  "calibration": {
+    "level3": {
+      "target_precision": 0.99,
+      "threshold": 0.8,
+      "validation_precision": 0.9900990099009901,
+      "validation_recall": 1.0,
+      "validation_alert_count": 3030,
+      "validation_alert_rate": 0.6733333333333333,
+      "threshold_floor_applied": 0.8,
+      "threshold_before_floor": 1.9418404128172083e-07,
+      "final_validation_precision": 1.0,
+      "final_validation_recall": 1.0,
+      "final_validation_alert_count": 3000,
+      "final_validation_alert_rate": 0.6666666666666666
+    },
+    "level2": {
+      "target_precision": 0.95,
+      "threshold": 0.6,
+      "validation_precision": 0.9502692429521697,
+      "validation_recall": 1.0,
+      "validation_alert_count": 3157,
+      "validation_alert_rate": 0.7015555555555556,
+      "threshold_floor_applied": 0.6,
+      "threshold_before_floor": 1.2144489081686702e-07,
+      "final_validation_precision": 1.0,
+      "final_validation_recall": 1.0,
+      "final_validation_alert_count": 3000,
+      "final_validation_alert_rate": 0.6666666666666666
+    },
+    "level1": {
+      "target_precision": 0.85,
+      "threshold": 0.4,
+      "validation_precision": 0.8500991782374611,
+      "validation_recall": 1.0,
+      "validation_alert_count": 3529,
+      "validation_alert_rate": 0.7842222222222223,
+      "threshold_floor_applied": 0.4,
+      "threshold_before_floor": 9.834628819131066e-08,
+      "final_validation_precision": 1.0,
+      "final_validation_recall": 1.0,
+      "final_validation_alert_count": 3000,
+      "final_validation_alert_rate": 0.6666666666666666
+    }
+  },
+  "source": "validation_calibration"
+}

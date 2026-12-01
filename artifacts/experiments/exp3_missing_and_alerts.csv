@@ -1,0 +1,4 @@
+﻿scenario,loss_rate,forced_drop_nodes,seed,n_samples,pdr,avg_delay_ms,complete_sample_rate,mean_missing_features,incomplete_samples,predictions_made,prediction_success_rate,accuracy,macro_f1,level0,level1,level2,level3,alerts_total,rule_triggered_samples
+无丢包,0.0,无,42,600,1.0,29.740831666666665,1.0,0.0,0,600,1.0,1.0,1.0,208,0,0,392,392,312
+20% 随机丢包,0.2,无,42,600,0.78125,30.04202133333333,0.36666666666666664,2.1866666666666665,380,600,1.0,0.8283333333333334,0.8252487741124583,261,0,13,326,339,245
+20% 丢包 + N4 驾驶状态节点故障,0.2,N4,43,600,0.59125,29.953655391120513,0.0,3.69,600,600,1.0,0.595,0.4738731306723906,295,0,14,291,305,107

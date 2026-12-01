@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 本地依赖与安装临时目录（不属于项目交付）
+pylibs/
+tmp/
+.tmp/
+tools/
+pytest-cache-files-*/
+artifacts/test_runs/
+artifacts/acl_test/
+artifacts/pytest_tmp/
+artifacts/_locked_acl_junk/
+artifacts/.mplcache/
+
+# 编辑器
+.idea/
+.vscode/
+.DS_Store
+
+# 运行产物中的缓存（模型与实验指标建议保留用于演示）
+artifacts/logs/*.log
+
+# PPT 制作工作区（截图工程与中间产物，不属于项目代码）
+artifacts/ppt_build/
+*.pptx
+
+# 无头浏览器临时 profile
+.chrome_profile*/
+_chrome_profile*/

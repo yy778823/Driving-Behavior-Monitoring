@@ -1,0 +1,22 @@
+[global]
+# 本项目在本机使用 --target 方式安装依赖时（不在 site-packages 中），
+# Streamlit 会自动把 developmentMode 判为 true，从而拒绝 --server.port。
+# 显式关闭开发模式，保证 `streamlit run app.py` 在任意安装位置都可启动。
+developmentMode = false
+
+[server]
+headless = true
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+serverAddress = "127.0.0.1"
+
+[theme]
+# 深色科技风：深藏青底、霓虹青主色；红/橙只用于告警与危险。
+base = "dark"
+primaryColor = "#22d3ee"
+backgroundColor = "#050b18"
+secondaryBackgroundColor = "#0a1830"
+textColor = "#dbeafe"
+font = "sans serif"

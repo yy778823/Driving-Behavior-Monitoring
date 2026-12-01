@@ -1,0 +1,6 @@
+﻿类别,Precision,Recall,F1,Support
+Safe,1.0,1.0,1.0,1500
+Aggressive,1.0,1.0,1.0,1500
+Distracted,1.0,1.0,1.0,1500
+Macro 平均,1.0,1.0,1.0,4500
+Accuracy,,,1.0,4500

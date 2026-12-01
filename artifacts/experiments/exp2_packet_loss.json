@@ -1,0 +1,331 @@
+{
+  "experiment": "exp2_packet_loss",
+  "generated_at": "2026-11-20T01:39:51+00:00",
+  "seed": 42,
+  "loss_rates": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "network_seeds": [
+    42,
+    43,
+    44
+  ],
+  "n_test_samples": 4500,
+  "summary": [
+    {
+      "loss_rate": 0.0,
+      "n_runs": 3,
+      "pdr_mean": 1.0,
+      "pdr_std": 0.0,
+      "actual_loss_rate_mean": 0.0,
+      "actual_loss_rate_std": 0.0,
+      "avg_delay_ms_mean": 29.963935407407405,
+      "avg_delay_ms_std": 0.10690412691381734,
+      "complete_sample_rate_mean": 1.0,
+      "complete_sample_rate_std": 0.0,
+      "mean_feature_completeness_mean": 1.0,
+      "mean_feature_completeness_std": 0.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "macro_f1_mean": 1.0,
+      "macro_f1_std": 0.0,
+      "recall_Safe_mean": 1.0,
+      "recall_Safe_std": 0.0,
+      "recall_Aggressive_mean": 1.0,
+      "recall_Aggressive_std": 0.0,
+      "recall_Distracted_mean": 1.0,
+      "recall_Distracted_std": 0.0,
+      "alert_level0_rate_mean": 0.3333333333333333,
+      "alert_level0_rate_std": 0.0,
+      "alert_level1_rate_mean": 0.0,
+      "alert_level1_rate_std": 0.0,
+      "alert_level2_rate_mean": 0.0,
+      "alert_level2_rate_std": 0.0,
+      "alert_level3_rate_mean": 0.6666666666666666,
+      "alert_level3_rate_std": 0.0
+    },
+    {
+      "loss_rate": 0.05,
+      "n_runs": 3,
+      "pdr_mean": 0.9511851851851851,
+      "pdr_std": 0.0018495355884665342,
+      "actual_loss_rate_mean": 0.04881481481481481,
+      "actual_loss_rate_std": 0.001849535588466493,
+      "avg_delay_ms_mean": 30.005172060871555,
+      "avg_delay_ms_std": 0.031447812401023574,
+      "complete_sample_rate_mean": 0.8212592592592592,
+      "complete_sample_rate_std": 0.007014388504391131,
+      "mean_feature_completeness_mean": 0.9511629629629629,
+      "mean_feature_completeness_std": 0.002041826020488089,
+      "accuracy_mean": 0.9655555555555555,
+      "accuracy_std": 0.002784436463587027,
+      "macro_f1_mean": 0.9655538945960006,
+      "macro_f1_std": 0.002785446360276483,
+      "recall_Safe_mean": 1.0,
+      "recall_Safe_std": 0.0,
+      "recall_Aggressive_mean": 0.9488888888888889,
+      "recall_Aggressive_std": 0.005747785402834492,
+      "recall_Distracted_mean": 0.9477777777777777,
+      "recall_Distracted_std": 0.0030792014356780415,
+      "alert_level0_rate_mean": 0.3479259259259259,
+      "alert_level0_rate_std": 0.001512635396789789,
+      "alert_level1_rate_mean": 0.0,
+      "alert_level1_rate_std": 0.0,
+      "alert_level2_rate_mean": 0.005703703703703704,
+      "alert_level2_rate_std": 0.001576577529910575,
+      "alert_level3_rate_mean": 0.6463703703703704,
+      "alert_level3_rate_std": 0.0017261007700342332
+    },
+    {
+      "loss_rate": 0.1,
+      "n_runs": 3,
+      "pdr_mean": 0.9012777777777777,
+      "pdr_std": 0.00230605750894638,
+      "actual_loss_rate_mean": 0.09872222222222223,
+      "actual_loss_rate_std": 0.002306057508946362,
+      "avg_delay_ms_mean": 30.001499461224046,
+      "avg_delay_ms_std": 0.16335086491821324,
+      "complete_sample_rate_mean": 0.660888888888889,
+      "complete_sample_rate_std": 0.009601954533541473,
+      "mean_feature_completeness_mean": 0.9012148148148148,
+      "mean_feature_completeness_std": 0.0020677814595863667,
+      "accuracy_mean": 0.9348888888888888,
+      "accuracy_std": 0.002914417121912008,
+      "macro_f1_mean": 0.9348638812116655,
+      "macro_f1_std": 0.0029271504602587325,
+      "recall_Safe_mean": 1.0,
+      "recall_Safe_std": 0.0,
+      "recall_Aggressive_mean": 0.902888888888889,
+      "recall_Aggressive_std": 0.004073400617738521,
+      "recall_Distracted_mean": 0.9017777777777778,
+      "recall_Distracted_std": 0.006301087501670101,
+      "alert_level0_rate_mean": 0.36288888888888887,
+      "alert_level0_rate_std": 0.0020000000000000018,
+      "alert_level1_rate_mean": 0.0,
+      "alert_level1_rate_std": 0.0,
+      "alert_level2_rate_mean": 0.010814814814814814,
+      "alert_level2_rate_std": 0.0007804187965076101,
+      "alert_level3_rate_mean": 0.6262962962962962,
+      "alert_level3_rate_std": 0.0016826395098667375
+    },
+    {
+      "loss_rate": 0.2,
+      "n_runs": 3,
+      "pdr_mean": 0.8003148148148148,
+      "pdr_std": 0.0017036030566084717,
+      "actual_loss_rate_mean": 0.1996851851851852,
+      "actual_loss_rate_std": 0.0017036030566084323,
+      "avg_delay_ms_mean": 30.007391423636772,
+      "avg_delay_ms_std": 0.15396213733229674,
+      "complete_sample_rate_mean": 0.4108148148148148,
+      "complete_sample_rate_std": 0.00025660011963979607,
+      "mean_feature_completeness_mean": 0.8001185185185186,
+      "mean_feature_completeness_std": 0.002086326245256477,
+      "accuracy_mean": 0.8643703703703703,
+      "accuracy_std": 0.005213152091826064,
+      "macro_f1_mean": 0.8638747152693319,
+      "macro_f1_std": 0.005298770728580728,
+      "recall_Safe_mean": 1.0,
+      "recall_Safe_std": 0.0,
+      "recall_Aggressive_mean": 0.7966666666666665,
+      "recall_Aggressive_std": 0.010583005244258372,
+      "recall_Distracted_mean": 0.7964444444444445,
+      "recall_Distracted_std": 0.0133388877319635,
+      "alert_level0_rate_mean": 0.4014814814814815,
+      "alert_level0_rate_std": 0.004778208421591116,
+      "alert_level1_rate_mean": 0.0,
+      "alert_level1_rate_std": 0.0,
+      "alert_level2_rate_mean": 0.02074074074074074,
+      "alert_level2_rate_std": 0.0010961961916258322,
+      "alert_level3_rate_mean": 0.5777777777777778,
+      "alert_level3_rate_std": 0.0037973349979188472
+    }
+  ],
+  "config_snapshot": {
+    "saved_at": "2026-11-20T01:39:51+00:00",
+    "config": {
+      "project": {
+        "name": "基于模拟车辆遥测数据的无线传感网络驾驶行为监测与分级告警系统",
+        "short_name": "驾驶行为监测与分级告警系统",
+        "version": "1.0.0",
+        "seed": 42
+      },
+      "data": {
+        "csv_path": "data/Driver_Behavior.csv",
+        "target": "behavior_label",
+        "labels": [
+          "Safe",
+          "Aggressive",
+          "Distracted"
+        ],
+        "features": [
+          "speed_kmph",
+          "accel_x",
+          "accel_y",
+          "brake_pressure",
+          "steering_angle",
+          "throttle",
+          "lane_deviation",
+          "phone_usage",
+          "headway_distance",
+          "reaction_time"
+        ],
+        "feature_groups": {
+          "motion": {
+            "name": "车辆运动节点",
+            "node_id": "N1",
+            "features": [
+              "speed_kmph",
+              "accel_x",
+              "accel_y"
+            ]
+          },
+          "operation": {
+            "name": "驾驶操作节点",
+            "node_id": "N2",
+            "features": [
+              "brake_pressure",
+              "throttle",
+              "steering_angle"
+            ]
+          },
+          "road": {
+            "name": "道路关系节点",
+            "node_id": "N3",
+            "features": [
+              "lane_deviation",
+              "headway_distance"
+            ]
+          },
+          "state": {
+            "name": "驾驶状态节点",
+            "node_id": "N4",
+            "features": [
+              "phone_usage",
+              "reaction_time"
+            ]
+          }
+        }
+      },
+      "split": {
+        "test_size": 0.15,
+        "val_size": 0.15,
+        "stratify": true
+      },
+      "model": {
+        "n_estimators": 600,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "max_depth": -1,
+        "min_child_samples": 20,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.9,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "min_split_gain": 0.0,
+        "early_stopping_rounds": 60,
+        "n_jobs": -1,
+        "verbosity": -1
+      },
+      "wsn": {
+        "loss_rates": [
+          0.0,
+          0.05,
+          0.1,
+          0.2
+        ],
+        "delay_min_ms": 10,
+        "delay_max_ms": 50,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "default_loss_rate": 0.1,
+        "default_seed": 42
+      },
+      "alerts": {
+        "fallback_thresholds": {
+          "level1": 0.4,
+          "level2": 0.6,
+          "level3": 0.8
+        },
+        "target_precision": {
+          "level1": 0.85,
+          "level2": 0.95,
+          "level3": 0.99
+        },
+        "rules": [
+          {
+            "id": "overspeed",
+            "field": "speed_kmph",
+            "operator": ">",
+            "value": 100.0,
+            "severity": 2,
+            "label": "超速",
+            "message": "车速 {value:.1f} km/h，超过仿真阈值 {threshold:.0f} km/h"
+          },
+          {
+            "id": "harsh_braking",
+            "field": "brake_pressure",
+            "operator": ">",
+            "value": 75.0,
+            "severity": 2,
+            "label": "急刹车",
+            "message": "制动压力 {value:.1f}，超过仿真阈值 {threshold:.0f}"
+          },
+          {
+            "id": "close_headway",
+            "field": "headway_distance",
+            "operator": "<",
+            "value": 10.0,
+            "severity": 2,
+            "label": "跟车过近",
+            "message": "跟车距离 {value:.1f} m，低于仿真阈值 {threshold:.0f} m"
+          },
+          {
+            "id": "lane_drift",
+            "field": "lane_deviation",
+            "operator": ">",
+            "value": 1.5,
+            "severity": 2,
+            "label": "车道偏移过大",
+            "message": "车道偏移 {value:.2f} m，超过仿真阈值 {threshold:.1f} m"
+          },
+          {
+            "id": "phone_use",
+            "field": "phone_usage",
+            "operator": "==",
+            "value": 1.0,
+            "severity": 3,
+            "label": "使用手机",
+            "message": "检测到手机使用标志 = {value:.0f}"
+          },
+          {
+            "id": "slow_reaction",
+            "field": "reaction_time",
+            "operator": ">",
+            "value": 1.5,
+            "severity": 1,
+            "label": "反应迟缓",
+            "message": "反应时间 {value:.2f} s，超过仿真阈值 {threshold:.1f} s"
+          }
+        ]
+      },
+      "paths": {
+        "artifacts": "artifacts",
+        "model_dir": "artifacts/models",
+        "metrics_dir": "artifacts/metrics",
+        "figures_dir": "artifacts/figures",
+        "logs_dir": "artifacts/logs",
+        "experiments_dir": "artifacts/experiments",
+        "reports_dir": "artifacts/reports",
+        "alerts_dir": "artifacts/alerts"
+      }
+    }
+  }
+}
